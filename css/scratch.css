@@ -1,0 +1,116 @@
+/* Base page styling: custom background color, font family, and font color */
+body {
+  background-color: #eaf4f8;
+  color: #102a43;
+  font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.65;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #0b2545;
+}
+
+/* Div 1: Top navigation bar */
+.nav-bar {
+  background-color: #0b2545;
+  padding: 15px 20px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-bar a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 14px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.nav-bar a:hover {
+  color: #5ce1e6;
+  text-decoration: underline;
+}
+
+/* Div 2: Hero header block */
+.hero-banner {
+  background-color: #134074;
+  color: #ffffff;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.hero-banner h1 {
+  color: #ffffff;
+  margin: 0 0 10px 0;
+  font-size: 38px;
+}
+
+.hero-banner p {
+  color: #d9edf7;
+  max-width: 650px;
+  margin: 0 auto;
+  font-size: 18px;
+}
+
+/* Div 3: Main centered content container */
+.content-wrapper {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* Div 4: Styled card blocks for sections */
+.section-card {
+  background-color: #ffffff;
+  border-left: 6px solid #0e7490;
+  border-radius: 8px;
+  padding: 25px 30px;
+  margin-bottom: 28px;
+  box-shadow: 0 3px 10px rgba(11, 37, 69, 0.08);
+}
+
+.dive-photo {
+  display: block;
+  width: 100%;
+  max-width: 720px;
+  height: auto;
+  margin: 15px auto;
+  border-radius: 8px;
+}
+
+.video-container {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.back-top {
+  text-align: center;
+  margin: 20px 0 40px 0;
+}
+
+.back-top a {
+  color: #0e7490;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.back-top a:hover {
+  text-decoration: underline;
+}

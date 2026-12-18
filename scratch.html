@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scuba Diving | From-Scratch Page</title>
+  <link rel="stylesheet" href="css/scratch.css" />
+  <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</head>
+<body id="top">
+
+  <div class="nav-bar">
+    <a href="index.html">← Professional Résumé</a>
+    <a href="#essentials">Dive Essentials</a>
+    <a href="#video-section">Reef Video</a>
+    <a href="#tableau-section">Ocean Data</a>
+    <a href="app.html">Play Web App →</a>
+  </div>
+
+  <div class="hero-banner">
+    <h1>Exploring the Underwater World</h1>
+    <p>Why scuba diving is one of the best ways to experience the 70% of Earth most people never see.</p>
+  </div>
+
+  <div class="content-wrapper">
+
+    <div class="section-card" id="essentials">
+      <h2>3 Essentials Every New Scuba Diver Learns</h2>
+      <ol>
+        <li>Mastering Buoyancy & Breathing
+          <ul>
+            <li>Never hold your breath while ascending</li>
+            <li>Use slow, steady inhales and exhales to hover effortlessly</li>
+            <li>Adjust your BCD (Buoyancy Control Device) in small bursts</li>
+          </ul>
+        </li>
+        <li>Pre-Dive Buddy Safety Checks (BWRAF)
+          <ul>
+            <li>BCD inflation and deflation</li>
+            <li>Weights secured and quick-release accessible</li>
+            <li>Releases, Air tank fully open, and Final okay</li>
+          </ul>
+        </li>
+        <li>Top Bucket-List Dive Destinations
+          <ul>
+            <li>Great Barrier Reef, Australia</li>
+            <li>Cozumel, Mexico (drift diving & coral walls)</li>
+            <li>Raja Ampat, Indonesia (highest marine biodiversity on Earth)</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+
+    <div class="section-card">
+      <h2>Beneath the Surface</h2>
+      <p>Clear visibility and calm currents make coral reef diving feel like flying in slow motion.</p>
+      <img
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Scuba_Diving_.jpg?width=900"
+        alt="Scuba diver exploring underwater"
+        class="dive-photo"
+      />
+    </div>
+
+    <div class="section-card" id="video-section">
+      <h2>Great Barrier Reef Dive (4K)</h2>
+      <p>Here is what a dive along the Great Barrier Reef actually looks like:</p>
+      <div class="video-container">
+        <iframe
+          src="https://www.youtube.com/embed/zY6ZDJl_aqg"
+          title="Scuba Diving the Great Barrier Reef 4K"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+
+    <div class="section-card" id="tableau-section">
+      <h2>Interactive Ocean Safety Data (Tableau)</h2>
+      <p>People often worry about sharks when they think about scuba diving. Explore this interactive Tableau dashboard comparing global shark encounters by water activity—notice how rarely scuba diving appears compared to surface sports:</p>
+      <tableau-viz
+        id="tableauViz"
+        src="https://public.tableau.com/views/SharkAttackAnalysis_17174264121250/Dashboard1"
+        width="100%"
+        height="700"
+        toolbar="bottom"
+        hide-tabs>
+      </tableau-viz>
+    </div>
+
+    <div class="back-top">
+      <a href="#top">↑ Back to Top</a>
+    </div>
+
+  </div>
+
+</body>
+</html>
